@@ -15,8 +15,8 @@
    "icon": "grid",
    "region": "EUR",
    "place": "Ukraine · Russia",
-   "head": "Russia fires 155 drones at Ukraine's power and rail",
-   "sum": "Nine regions hit overnight, at least 4 killed. Ukraine's drones struck power and fuel plants in Russia.",
+   "head": "Russian drones hit Ukraine's power and rail; 4 killed",
+   "sum": "Overnight wave struck nine regions. Ukraine's drones hit power and fuel plants inside Russia.",
    "src": "rep",
    "outlets": "Euronews, citing Ukrainian officials",
    "lat": 50.4,
@@ -33,7 +33,8 @@
    "src": "off",
    "outlets": "Kuwait foreign ministry · Arab News · CBS",
    "lat": 29.4,
-   "lon": 47.9
+   "lon": 47.9,
+   "dy": -3
   },
   {
    "id": "nz",
@@ -72,8 +73,8 @@
    "outlets": "AP · Times of Israel · Al Jazeera",
    "lat": 39.9,
    "lon": 32.9,
-   "dx": 3,
-   "dy": -2
+   "dx": 8,
+   "dy": 0
   },
   {
    "id": "tank",
@@ -85,7 +86,9 @@
    "src": "off",
    "outlets": "CENTCOM via AP · CBS",
    "lat": 24.5,
-   "lon": 58.5
+   "lon": 58.5,
+   "dx": 6,
+   "dy": -4
   },
   {
    "id": "yem",
@@ -97,7 +100,8 @@
    "src": "2+",
    "outlets": "AP · Times of Israel",
    "lat": 13.6,
-   "lon": 44.0
+   "lon": 44.0,
+   "dy": -2
   },
   {
    "id": "gaza",
@@ -141,7 +145,7 @@
    "id": "uga",
    "tier": "card",
    "region": "AFR",
-   "place": "Uganda · Congo",
+   "place": "Uganda · DRC",
    "head": "Uganda to pull troops out of DR Congo's Lubero",
    "sum": "Pull-out within two weeks after row over army chief's posts.",
    "src": "2+",
@@ -200,7 +204,9 @@
    "src": "off",
    "outlets": "Estonian FM via Euronews",
    "lat": 59.4,
-   "lon": 24.7
+   "lon": 24.7,
+   "dx": -6,
+   "dy": 3
   },
   {
    "id": "rus",
@@ -356,7 +362,7 @@
    "id": "flu",
    "tier": "also",
    "region": "ASI",
-   "head": "Bird flu hits poultry farms",
+   "head": "Bird flu hits farms",
    "sum": "in Japan, S. Korea.",
    "src": "rep",
    "lat": 36,
@@ -396,7 +402,7 @@
    "id": "can",
    "tier": "also",
    "region": "AMR",
-   "head": "Canada fast-tracks 800 km Arctic highway.",
+   "head": "Canada fast-tracks Arctic highway.",
    "sum": "",
    "src": "off",
    "lat": 65,
@@ -451,8 +457,8 @@
  ],
  "numbers": [
   {
-   "v": "155",
-   "l": "Russian drones launched at Ukraine overnight"
+   "v": "65/130",
+   "l": "NZ coalition seats in final count; 66 needed"
   },
   {
    "v": "16",
@@ -537,10 +543,6 @@
   {
    "date": "THU 26 NOV",
    "story": "Cairo fuel-tanker fire kills 31"
-  },
-  {
-   "date": "SAT 28 NOV",
-   "story": "Macy's parade, delayed by storm"
   }
  ]
 }

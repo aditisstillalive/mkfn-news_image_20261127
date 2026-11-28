@@ -61,6 +61,12 @@ const also = byTier('also').map((s) => `
 // --- map with numbered pins
 const MW = data.layout.mapW, MH = data.layout.mapH;
 const proj = projector(MW, MH);
+const pinXY = stories.filter((s) => s.lat !== undefined && s.tier !== 'also').map((s) => {
+  const [x, y] = proj(s.lon + (s.dx ?? 0), s.lat + (s.dy ?? 0));
+  return { n: s.n, x, y, r: s.tier === 'hero' ? 8.5 : 6.5 };
+});
+for (const a of pinXY) for (const b of pinXY) if (a.n < b.n && Math.hypot(a.x - b.x, a.y - b.y) < a.r + b.r + 1)
+  console.warn(`PIN OVERLAP: ${a.n} and ${b.n} (${Math.hypot(a.x - b.x, a.y - b.y).toFixed(1)}px apart)`);
 const pins = stories.filter((s) => s.lat !== undefined && s.tier !== 'also').map((s) => {
   const [x, y] = proj(s.lon + (s.dx ?? 0), s.lat + (s.dy ?? 0));
   const r = s.tier === 'hero' ? 8.5 : 6.5;
@@ -104,7 +110,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>${css}</st
   <section class="mid">
     <div class="cards">${cards}</div>
     <aside>
-      <div class="boxtitle">WHERE IT HAPPENED · pins = story numbers</div>
+      <div class="boxtitle">WHERE IT HAPPENED · pins = story numbers · dots = also today</div>
       <div class="map">${map}</div>
       <div class="boxtitle">THE DAY IN NUMBERS</div>
       <div class="numbers">${numbers}</div>
