@@ -1,0 +1,14 @@
+{
+  "name": "mkfn-news-image-20261127",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build/render.mjs",
+    "gate": "node build/gate.mjs entry.png"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

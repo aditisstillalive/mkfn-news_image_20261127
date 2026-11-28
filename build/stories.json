@@ -1,0 +1,546 @@
+{
+ "masthead": "FRIDAY 27 NOVEMBER 2026",
+ "kicker": "World news · 40 stories",
+ "mastRight": "",
+ "subhead": "Drone war on energy · Kuwait protests to Iran · NZ count: no majority · UN famine warning · Wall St best week",
+ "footer": "Events that happened or were first reported on Fri 27 Nov 2026, any time zone. Sources: wires, outlets, official statements.",
+ "layout": {
+  "mapW": 352,
+  "mapH": 158
+ },
+ "stories": [
+  {
+   "id": "ukr",
+   "tier": "hero",
+   "icon": "grid",
+   "region": "EUR",
+   "place": "Ukraine · Russia",
+   "head": "Drone war on energy: 155 Russian drones hit 9 Ukrainian regions",
+   "sum": "Overnight wave hit power and rail sites; at least 4 killed. Ukraine struck power and fuel plants in Russia.",
+   "src": "rep",
+   "outlets": "Euronews, citing Ukrainian officials",
+   "lat": 50.4,
+   "lon": 30.5
+  },
+  {
+   "id": "kwt",
+   "tier": "hero",
+   "icon": "summons",
+   "region": "MEA",
+   "place": "Kuwait · Iran",
+   "head": "Kuwait summons Iran's envoy after deadly drone attack",
+   "sum": "Protest note over “continued attacks” after Iranian drones killed two Italians on Thursday.",
+   "src": "off",
+   "outlets": "Kuwait foreign ministry · Arab News · CBS",
+   "lat": 29.4,
+   "lon": 47.9
+  },
+  {
+   "id": "nz",
+   "tier": "hero",
+   "icon": "ballot",
+   "region": "ASI",
+   "place": "New Zealand",
+   "head": "NZ final count: Luxon's coalition one seat short",
+   "sum": "Special votes give the coalition 65 of 130 seats, one short of 66; centrist Opportunity (7 seats) holds the balance.",
+   "src": "off",
+   "outlets": "Electoral Commission · Irish Times · Reuters",
+   "lat": -41.3,
+   "lon": 174.8,
+   "dx": -6
+  },
+  {
+   "id": "fam",
+   "tier": "card",
+   "region": "GLB",
+   "place": "UN · Rome",
+   "head": "UN: famine risk rising in 16 hunger hotspots",
+   "sum": "Sudan, South Sudan, Gaza, Yemen among worst; 10 of 16 in Africa.",
+   "src": "off",
+   "outlets": "FAO · WFP · Reuters · AP",
+   "lat": 41.9,
+   "lon": 12.5
+  },
+  {
+   "id": "pact",
+   "tier": "card",
+   "region": "MEA",
+   "place": "Turkey",
+   "head": "Turkey ratifies Saudi–Pakistan defence pact",
+   "sum": "Erdogan completes three-nation Mecca pact as allies meet in Islamabad.",
+   "src": "2+",
+   "outlets": "AP · Times of Israel · Al Jazeera",
+   "lat": 39.9,
+   "lon": 32.9,
+   "dx": 3,
+   "dy": -2
+  },
+  {
+   "id": "tank",
+   "tier": "card",
+   "region": "MEA",
+   "place": "Gulf of Oman",
+   "head": "US disables sixth blockade-running ship",
+   "sum": "CENTCOM: jet hit tanker Pacific Archer in Gulf of Oman; crew unharmed.",
+   "src": "off",
+   "outlets": "CENTCOM via AP · CBS",
+   "lat": 24.5,
+   "lon": 58.5
+  },
+  {
+   "id": "yem",
+   "tier": "card",
+   "region": "MEA",
+   "place": "Yemen",
+   "head": "Airstrike on Taiz building kills 11",
+   "sum": "Houthi-run ministry blames Saudi-led coalition; no coalition comment.",
+   "src": "2+",
+   "outlets": "AP · Times of Israel",
+   "lat": 13.6,
+   "lon": 44.0
+  },
+  {
+   "id": "gaza",
+   "tier": "card",
+   "region": "MEA",
+   "place": "Gaza",
+   "head": "Israeli strikes kill 7 across Gaza",
+   "sum": "Gaza City, Muwasi, Jabaliya hit; two guards killed near MSF clinic.",
+   "src": "2+",
+   "outlets": "AP · ABC News",
+   "lat": 31.5,
+   "lon": 34.45,
+   "dx": -7,
+   "dy": -1
+  },
+  {
+   "id": "chn",
+   "tier": "card",
+   "region": "ASI",
+   "place": "China",
+   "head": "China stocks jump most in two years",
+   "sum": "Rally after State Council urges ‘national team’ funds to steady market.",
+   "src": "2+",
+   "outlets": "Reuters · Global Times · Zaobao",
+   "lat": 31.2,
+   "lon": 121.5
+  },
+  {
+   "id": "ken",
+   "tier": "card",
+   "region": "AFR",
+   "place": "Kenya",
+   "head": "Cult leader guilty over 123 starvation deaths",
+   "sum": "Paul Mackenzie and 29 others convicted of manslaughter over Shakahola.",
+   "src": "2+",
+   "outlets": "BBC · Reuters · Daily Nation",
+   "lat": -3.2,
+   "lon": 40.1
+  },
+  {
+   "id": "uga",
+   "tier": "card",
+   "region": "AFR",
+   "place": "Uganda · Congo",
+   "head": "Uganda to pull troops out of DR Congo's Lubero",
+   "sum": "Pull-out within two weeks after row over army chief's posts.",
+   "src": "2+",
+   "outlets": "BBC · Africanews · France 24",
+   "lat": -0.15,
+   "lon": 29.2,
+   "dx": -4
+  },
+  {
+   "id": "storm",
+   "tier": "card",
+   "region": "AMR",
+   "place": "US East",
+   "head": "Storm leaves 540,000 still without power",
+   "sum": "Thanksgiving storm clean-up; water rescues from New York to Virginia.",
+   "src": "2+",
+   "outlets": "AP · Washington Post · CBS",
+   "lat": 37.5,
+   "lon": -77,
+   "dy": -5,
+   "dx": 0
+  },
+  {
+   "id": "bf",
+   "tier": "card",
+   "region": "AMR",
+   "place": "USA",
+   "head": "Black Friday online sales head for $13bn record",
+   "sum": "Adobe: $9.7bn online by 6:30pm ET, up 12.8% on last year.",
+   "src": "2+",
+   "outlets": "Adobe Analytics · Reuters · TechCrunch",
+   "lat": 39,
+   "lon": -100
+  },
+  {
+   "id": "wall",
+   "tier": "card",
+   "region": "AMR",
+   "place": "Wall Street",
+   "head": "Stocks post best week in over a year",
+   "sum": "Half-day session: S&P 500 +1.6% to 7,297; Nasdaq +2.3%.",
+   "src": "2+",
+   "outlets": "AP · Yahoo Finance · Schwab",
+   "lat": 40.7,
+   "lon": -74,
+   "dx": 9,
+   "dy": 3
+  },
+  {
+   "id": "est",
+   "tier": "card",
+   "region": "EUR",
+   "place": "Estonia",
+   "head": "Estonia to shut Russia border from 1 Dec",
+   "sum": "FM Tsahkna, in Baku, cites sabotage: closure “to secure Europe”.",
+   "src": "off",
+   "outlets": "Estonian FM via Euronews",
+   "lat": 59.4,
+   "lon": 24.7
+  },
+  {
+   "id": "rus",
+   "tier": "also",
+   "region": "EUR",
+   "head": "Russia says it downed 318 drones;",
+   "sum": "2 killed in Bryansk.",
+   "src": "off",
+   "lat": 54,
+   "lon": 38
+  },
+  {
+   "id": "eu",
+   "tier": "also",
+   "region": "EUR",
+   "head": "EU budget summit collapses;",
+   "sum": "leaders to retry in Dec.",
+   "src": "2+",
+   "lat": 50.8,
+   "lon": 4.4
+  },
+  {
+   "id": "afp",
+   "tier": "also",
+   "region": "EUR",
+   "head": "AFP client platform offline",
+   "sum": "after cyberattack.",
+   "src": "2+",
+   "lat": 48.9,
+   "lon": 2.35
+  },
+  {
+   "id": "uk",
+   "tier": "also",
+   "region": "EUR",
+   "head": "UK publishes EU reset texts:",
+   "sum": "food, carbon, youth mobility.",
+   "src": "rep",
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
+   "id": "ita",
+   "tier": "also",
+   "region": "EUR",
+   "head": "Italy passes school burqa ban,",
+   "sum": "limits foreign pupils.",
+   "src": "rep",
+   "lat": 41.9,
+   "lon": 12.5
+  },
+  {
+   "id": "zaf",
+   "tier": "also",
+   "region": "AFR",
+   "head": "S&P lifts South Africa to BB+;",
+   "sum": "rand debt investment grade.",
+   "src": "2+",
+   "lat": -26.2,
+   "lon": 28
+  },
+  {
+   "id": "ner",
+   "tier": "also",
+   "region": "AFR",
+   "head": "Niger: 13 guards killed",
+   "sum": "near Mali border.",
+   "src": "off",
+   "lat": 14.2,
+   "lon": 1.45
+  },
+  {
+   "id": "bdi",
+   "tier": "also",
+   "region": "AFR",
+   "head": "Burundi bars opposition leader Rwasa",
+   "sum": "from 2027 vote.",
+   "src": "2+",
+   "lat": -3.4,
+   "lon": 29.4
+  },
+  {
+   "id": "ebo",
+   "tier": "also",
+   "region": "AFR",
+   "head": "WHO updates DR Congo Ebola advice;",
+   "sum": "emergency stays.",
+   "src": "off",
+   "lat": 0.5,
+   "lon": 25.2
+  },
+  {
+   "id": "jhb",
+   "tier": "also",
+   "region": "AFR",
+   "head": "Johannesburg elects Mashaba mayor",
+   "sum": "in ANC-backed deal.",
+   "src": "2+",
+   "lat": -26.2,
+   "lon": 28.05
+  },
+  {
+   "id": "vnm",
+   "tier": "also",
+   "region": "ASI",
+   "head": "Moody's upgrades Vietnam to Ba1,",
+   "sum": "a notch below inv. grade.",
+   "src": "2+",
+   "lat": 21,
+   "lon": 105.8
+  },
+  {
+   "id": "thk",
+   "tier": "also",
+   "region": "ASI",
+   "head": "Thailand, Cambodia agree sea site visits",
+   "sum": "at KL talks.",
+   "src": "2+",
+   "lat": 10.5,
+   "lon": 102.5
+  },
+  {
+   "id": "aus",
+   "tier": "also",
+   "region": "ASI",
+   "head": "Australia sanctions two alleged Iranian agents",
+   "sum": "over antisemitic attacks.",
+   "src": "2+",
+   "lat": -33.9,
+   "lon": 151.2
+  },
+  {
+   "id": "kor",
+   "tier": "also",
+   "region": "ASI",
+   "head": "Seoul returns six North Korean fishermen",
+   "sum": "rescued at sea.",
+   "src": "2+",
+   "lat": 37.6,
+   "lon": 127
+  },
+  {
+   "id": "twn",
+   "tier": "also",
+   "region": "ASI",
+   "head": "China drills Taiwan landing tactics.",
+   "sum": "",
+   "src": "2+",
+   "lat": 24.5,
+   "lon": 118.5
+  },
+  {
+   "id": "flu",
+   "tier": "also",
+   "region": "ASI",
+   "head": "Bird flu hits poultry farms",
+   "sum": "in Japan, S. Korea.",
+   "src": "rep",
+   "lat": 36,
+   "lon": 139
+  },
+  {
+   "id": "lbn",
+   "tier": "also",
+   "region": "MEA",
+   "head": "Lebanon: French plan would keep UNIFIL",
+   "sum": "past 31 Dec.",
+   "src": "rep",
+   "lat": 33.9,
+   "lon": 35.5
+  },
+  {
+   "id": "f1",
+   "tier": "also",
+   "region": "MEA",
+   "head": "F1 Qatar: Antonelli tops both practices.",
+   "sum": "",
+   "src": "2+",
+   "lat": 25.5,
+   "lon": 51.45
+  },
+  {
+   "id": "opec",
+   "tier": "also",
+   "region": "AMR",
+   "head": "Reuters: US pushed Venezuela, Iraq to quit OPEC;",
+   "sum": "US disputes parts.",
+   "src": "rep",
+   "lat": 10.5,
+   "lon": -66.9
+  },
+  {
+   "id": "can",
+   "tier": "also",
+   "region": "AMR",
+   "head": "Canada fast-tracks 800 km Arctic highway.",
+   "sum": "",
+   "src": "off",
+   "lat": 65,
+   "lon": -126
+  },
+  {
+   "id": "per",
+   "tier": "also",
+   "region": "AMR",
+   "head": "Peru: 8 soldiers killed",
+   "sum": "in helicopter crash.",
+   "src": "off",
+   "lat": -13,
+   "lon": -74
+  },
+  {
+   "id": "nys",
+   "tier": "also",
+   "region": "AMR",
+   "head": "NY Senate leader Andrea Stewart-Cousins dies,",
+   "sum": "aged 76.",
+   "src": "2+",
+   "lat": 40.9,
+   "lon": -73.9
+  },
+  {
+   "id": "gold",
+   "tier": "also",
+   "region": "GLB",
+   "head": "Gold rebounds ~3%",
+   "sum": "from 14-month low.",
+   "src": "rep"
+  },
+  {
+   "id": "wwe",
+   "tier": "also",
+   "region": "GLB",
+   "head": "WWE wrestler Bronson Reed dies,",
+   "sum": "aged 38.",
+   "src": "2+"
+  },
+  {
+   "id": "nfl",
+   "tier": "also",
+   "region": "AMR",
+   "head": "NFL: Steelers end Broncos' 6-game streak.",
+   "sum": "",
+   "src": "2+",
+   "lat": 40.4,
+   "lon": -80
+  }
+ ],
+ "numbers": [
+  {
+   "v": "155",
+   "l": "Russian drones launched at Ukraine overnight"
+  },
+  {
+   "v": "16",
+   "l": "UN hunger hotspots at rising famine risk"
+  },
+  {
+   "v": "123",
+   "l": "Shakahola deaths in Kenya cult verdict"
+  },
+  {
+   "v": "$9.7bn",
+   "l": "US online Black Friday spend by 6:30pm ET"
+  },
+  {
+   "v": "540k",
+   "l": "US customers still without power (Fri pm)"
+  },
+  {
+   "v": "7,297",
+   "l": "S&P 500 close, +1.6% on the day"
+  }
+ ],
+ "timeline": [
+  {
+   "t": "00:30",
+   "id": "afp",
+   "label": "AFP platform hit by cyberattack"
+  },
+  {
+   "t": "01:00",
+   "id": "nz",
+   "label": "NZ final vote count published"
+  },
+  {
+   "t": "06:20",
+   "id": "chn",
+   "label": "China stocks surge"
+  },
+  {
+   "t": "09:00",
+   "id": "fam",
+   "label": "UN hunger hotspots report"
+  },
+  {
+   "t": "13:30",
+   "id": "ken",
+   "label": "Kenya cult verdict"
+  },
+  {
+   "t": "18:00",
+   "id": "wall",
+   "label": "Wall St closes best week in a year"
+  },
+  {
+   "t": "22:00",
+   "id": "tank",
+   "label": "CENTCOM: tanker disabled"
+  },
+  {
+   "t": "23:30",
+   "id": "bf",
+   "label": "Adobe: $9.7bn US online spend"
+  }
+ ],
+ "datecheck": [
+  {
+   "date": "THU 26 NOV",
+   "story": "Iranian drones kill two Italians in Kuwait (Kuwait's protest came Fri)"
+  },
+  {
+   "date": "THU 26 NOV",
+   "story": "FIFA confirms data breach after cyberattack"
+  },
+  {
+   "date": "THU 26 NOV",
+   "story": "Guinea-Bissau junta delays elections to 2028"
+  },
+  {
+   "date": "THU 26 NOV",
+   "story": "DR Congo Ebola cases pass 12,000"
+  },
+  {
+   "date": "THU 26 NOV",
+   "story": "Cairo fuel-tanker fire kills 31"
+  },
+  {
+   "date": "SAT 28 NOV",
+   "story": "Macy's parade, delayed by storm"
+  }
+ ]
+}
